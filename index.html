@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>The Purple Wash | Retro Miniatures & 3D Print</title>
+    <style>
+        /* Retro-System-Schriftarten */
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+        }
+
+        /* Sidebar für das Archiv-Feeling */
+        nav {
+            background-color: #1a1a1a;
+            height: 100vh;
+            padding: 20px;
+            border-right: 2px solid #4b0082;
+            position: fixed;
+            width: 210px;
+        }
+
+        .main-content {
+            margin-left: 250px;
+            padding: 40px;
+        }
+
+        h1 { color: #9370db; border-bottom: 2px solid #d4af37; padding-bottom: 10px; }
+        h2 { color: #d4af37; }
+
+        /* Prozess-Karten */
+        .project-card {
+            background: #1e1e1e;
+            border: 1px solid #333;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover { border-color: #9370db; }
+
+        .status-badge {
+            background: #4b0082;
+            color: white;
+            padding: 4px 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+            border-radius: 2px;
+        }
+
+        .steps {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            font-size: 14px;
+            color: #888;
+        }
+
+        .steps span { border-bottom: 1px solid #444; }
+
+        a { color: #d4af37; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>THE PURPLE WASH</h2>
+    <p><i>"Old School Soul, Digital Heart"</i></p>
+    <hr>
+    <p><a href="#">📜 Logbuch</a></p>
+    <p><a href="#">🏗️ Die Schmiede (3D)</a></p>
+    <p><a href="#">🎨 Malschule</a></p>
+    <p><a href="#">📸 Galerie</a></p>
+</nav>
+
+<div class="main-content">
+    <h1>Aktuelle Projekte</h1>
+
+    <div class="project-card">
+        <span class="status-badge">In Arbeit: Bemalung</span>
+        <h2>Chaos Warrior - 1994 Style</h2>
+        <p>Ein moderner 3D-Druck, skaliert auf 28mm "Heroic Scale". Der Fokus liegt auf harten Highlights und dem klassischen lila Farbschema.</p>
+        <div class="steps">
+            <span>Step 1: Slicing ✓</span>
+            <span>Step 2: Printing ✓</span>
+            <span>Step 3: Painting ...</span>
+        </div>
+    </div>
+
+    <div class="project-card">
+        <span class="status-badge">Abgeschlossen</span>
+        <h2>Der Goblin-König</h2>
+        <p>Prozessbericht über das Glazing von grüner Haut. Von der Grundierung bis zum finalen Schutzlack.</p>
+        <a href="#">Zum vollen Bericht →</a>
+    </div>
+</div>
+
+</body>
+</html>
